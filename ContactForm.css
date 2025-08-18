@@ -1,20 +1,26 @@
 .ContactContainer{
    
-   width: 200;
+   width: 400px;
+   height: 300px;
    margin: 40px auto;
-   background-image: linear-gradient(to right ,pink,red);
+   background-image: linear-gradient(to right ,pink,rgb(254, 27, 65));
    padding-top: 30px;
    padding-left: 70px;
+   border-radius: 10px;
 
 }
 .FormContainer{
      width: 200px;
      height: 200px;
      margin-top: 30px;
+    
+
 }
 input{
     padding-top: 3px;
     display: inline-block;
     margin-bottom: 10px;
     border: 3px solid white;
+    background-color: yellow;
+    border-radius:5px;
 }
